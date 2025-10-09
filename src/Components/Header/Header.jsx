@@ -58,11 +58,7 @@ const Header = () => {
       </div>
       <div className="navbar-end">
         <button className="btn bg-black text-white">
-          <a
-            href="https://github.com/Ashiqweb123"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://github.com/Ashiqweb123" target="_blank">
             GitHub contribute
           </a>
         </button>
