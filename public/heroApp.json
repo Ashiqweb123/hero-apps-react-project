@@ -1,0 +1,453 @@
+[
+  {
+    "id": 11,
+    "image": "https://play-lh.googleusercontent.com/qzd5vlydFBIqYusKaQbrHSBsXPM4yi5kHuuspRPu-fTyw7bFwvthksMiSEGY1cUcJuw",
+    "title": "TravelBuddy",
+    "companyName": "GlobeTrek Solutions",
+    "description": "TravelBuddy helps adventurers plan perfect trips by providing curated itineraries, nearby attractions, and real-time weather updates. It integrates hotel booking, car rental, and local guides into one clean interface. Users can also share travel journals and get AI-based trip suggestions based on budget and time.",
+    "size": 92,
+    "reviews": 9845,
+    "ratingAvg": 4.6,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 478 },
+      { "name": "2 star", "count": 631 },
+      { "name": "3 star", "count": 954 },
+      { "name": "4 star", "count": 2478 },
+      { "name": "5 star", "count": 5304 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6VIBDIeKlJXclyL6AltStvBAxG8Yj0QkCqw&s",
+    "title": "PetPal Care",
+    "companyName": "HappyTails Co.",
+    "description": "PetPal Care lets pet owners manage their pets’ health, vet schedules, and feeding times. It features a digital health log, vaccination reminders, and diet recommendations. The app even connects you to nearby veterinarians and pet supply stores, ensuring your furry friends stay healthy and happy.",
+    "size": 58,
+    "reviews": 4523,
+    "ratingAvg": 4.8,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 118 },
+      { "name": "2 star", "count": 236 },
+      { "name": "3 star", "count": 428 },
+      { "name": "4 star", "count": 912 },
+      { "name": "5 star", "count": 2829 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://play-lh.googleusercontent.com/EUwXivpY8zAPy77PFtz8uSW3sARdEF-5YyP0XNjGDPgnjNRiOiQmWxF1FyM7-mBUDA",
+    "title": "CineTime",
+    "companyName": "StreamHouse Media",
+    "description": "CineTime brings you trailers, reviews, and personalized movie suggestions. It tracks what you’ve watched, reminds you of upcoming releases, and syncs with major OTT platforms. Users can rate, review, and discuss films in community threads for a rich cinematic experience.",
+    "size": 77,
+    "reviews": 10324,
+    "ratingAvg": 4.4,
+    "downloads": 3300000,
+    "ratings": [
+      { "name": "1 star", "count": 734 },
+      { "name": "2 star", "count": 981 },
+      { "name": "3 star", "count": 1520 },
+      { "name": "4 star", "count": 2745 },
+      { "name": "5 star", "count": 4344 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://static.wixstatic.com/media/2cd74a_ba77bc25f8004da7af90484026b0d932~mv2.png",
+    "title": "FoodCrate",
+    "companyName": "UrbanEats Ltd.",
+    "description": "FoodCrate is your personal food discovery and delivery assistant. From local favorites to global cuisines, it helps users find restaurants that match their mood and taste. With a loyalty reward system and live order tracking, dining is now easier and more rewarding.",
+    "size": 69,
+    "reviews": 18425,
+    "ratingAvg": 4.5,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 1589 },
+      { "name": "2 star", "count": 2032 },
+      { "name": "3 star", "count": 3045 },
+      { "name": "4 star", "count": 4689 },
+      { "name": "5 star", "count": 7070 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://play-lh.googleusercontent.com/dh9Fk20MwwASwsbdcbU3ZkGPqmowJIB92NJ-LCavxGlFBli36ByMYtYZkpVtqqJNbA=w240-h480-rw",
+    "title": "EcoTrack",
+    "companyName": "GreenFuture Apps",
+    "description": "EcoTrack motivates users to adopt a sustainable lifestyle. It tracks carbon footprint, water usage, and daily eco-friendly actions. Users can join community challenges, earn badges, and get eco tips. The app integrates with smart devices to monitor home energy usage automatically.",
+    "size": 54,
+    "reviews": 6432,
+    "ratingAvg": 4.7,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 239 },
+      { "name": "2 star", "count": 371 },
+      { "name": "3 star", "count": 648 },
+      { "name": "4 star", "count": 1764 },
+      { "name": "5 star", "count": 3410 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://pbs.twimg.com/media/F9S6MzbagAAE62b?format=jpg&name=large",
+    "title": "SketchBoard X",
+    "companyName": "CreativePixel Studio",
+    "description": "SketchBoard X is a modern drawing and design app with professional-grade brushes, layers, and export tools. Artists can collaborate in real-time and share work instantly. Whether you’re doodling or designing concept art, its lightweight performance ensures a seamless experience.",
+    "size": 135,
+    "reviews": 17982,
+    "ratingAvg": 4.3,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 2154 },
+      { "name": "2 star", "count": 1821 },
+      { "name": "3 star", "count": 2738 },
+      { "name": "4 star", "count": 4620 },
+      { "name": "5 star", "count": 6649 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://play-lh.googleusercontent.com/xeL6KFN5wbv88EAN1HT3fk-ihtW-7MBQwmyaDsufvKBEBSKpNnhkSm3EUmhJTv98PGsO=w240-h480-rw",
+    "title": "StoryPlay",
+    "companyName": "DreamByte Interactive",
+    "description": "StoryPlay offers interactive story-based games where every decision changes the storyline. It combines cinematic visuals, emotional soundtracks, and branching narratives that adapt to player choices. Perfect for those who love mystery, romance, or adventure genres.",
+    "size": 198,
+    "reviews": 26314,
+    "ratingAvg": 4.8,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 1332 },
+      { "name": "2 star", "count": 1527 },
+      { "name": "3 star", "count": 2314 },
+      { "name": "4 star", "count": 5621 },
+      { "name": "5 star", "count": 15520 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://play-lh.googleusercontent.com/w7CUHyohKVC990oDElL5GSBZSvSglZ4_fuj375VqLkP-l1DA9wzh2r0z4UrH2vZryCUi=w240-h480-rw",
+    "title": "CryptoSphere",
+    "companyName": "BlockVerse Labs",
+    "description": "CryptoSphere is a real-time crypto portfolio tracker offering live prices, blockchain news, and AI-based price predictions. It supports over 2000 tokens and provides secure portfolio sync across devices. The app also includes a ‘learn crypto’ section for beginners.",
+    "size": 61,
+    "reviews": 9428,
+    "ratingAvg": 4.4,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 768 },
+      { "name": "2 star", "count": 914 },
+      { "name": "3 star", "count": 1314 },
+      { "name": "4 star", "count": 2890 },
+      { "name": "5 star", "count": 3542 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://play-lh.googleusercontent.com/X1mbWVQRlT59C3iabDrOZA-yFT50oN3sMQ0JFD8H778T1VLZE3exfytePT6m_wFR-g",
+    "title": "NewsFlash 360",
+    "companyName": "InsightWave Media",
+    "description": "NewsFlash 360 curates breaking news from credible sources and summarizes them using AI. Users can personalize their feed based on topics like politics, tech, health, and entertainment. The offline mode and text-to-speech reader make staying informed easy on the go.",
+    "size": 52,
+    "reviews": 8642,
+    "ratingAvg": 4.6,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 438 },
+      { "name": "2 star", "count": 567 },
+      { "name": "3 star", "count": 902 },
+      { "name": "4 star", "count": 2294 },
+      { "name": "5 star", "count": 4441 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://i.pinimg.com/736x/dd/59/49/dd594952a1f072fe4714e657f98de6ba.jpg",
+    "title": "DailyFit Yoga",
+    "companyName": "WellZen Studios",
+    "description": "DailyFit Yoga provides step-by-step guided yoga and meditation routines for all skill levels. The app includes detailed video sessions, progress tracking, and breathing exercises to improve flexibility and focus. Users can customize schedules and track mental health progress over time.",
+    "size": 74,
+    "reviews": 7345,
+    "ratingAvg": 4.9,
+    "downloads": 1600000,
+    "ratings": [
+      { "name": "1 star", "count": 98 },
+      { "name": "2 star", "count": 156 },
+      { "name": "3 star", "count": 432 },
+      { "name": "4 star", "count": 1289 },
+      { "name": "5 star", "count": 5370 }
+    ]
+  },
+  {
+    "id": 21,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8aeHNpYNc2NCX12htpzSisbELjOqCDgCBTA&s",
+    "title": "CityDrive",
+    "companyName": "AutoWay Mobility",
+    "description": "CityDrive is a car-sharing and navigation app that connects users with nearby electric vehicles for quick rentals. It includes dynamic pricing, live traffic updates, and smart route suggestions. CityDrive encourages eco-friendly commuting and supports one-click EV charging station locators.",
+    "size": 101,
+    "reviews": 5312,
+    "ratingAvg": 4.2,
+    "downloads": 970000,
+    "ratings": [
+      { "name": "1 star", "count": 689 },
+      { "name": "2 star", "count": 743 },
+      { "name": "3 star", "count": 1028 },
+      { "name": "4 star", "count": 1620 },
+      { "name": "5 star", "count": 1232 }
+    ]
+  },
+  {
+    "id": 22,
+    "image": "https://img.freepik.com/premium-vector/word-rise-shine-white-background_1184763-497.jpg",
+    "title": "WordRise",
+    "companyName": "Lexico Labs",
+    "description": "WordRise is a vocabulary booster and word game hybrid designed for learners and language lovers. It includes multiple game modes, flashcards, and daily challenges. The app uses spaced repetition to help users remember words faster and longer.",
+    "size": 45,
+    "reviews": 7213,
+    "ratingAvg": 4.8,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 172 },
+      { "name": "2 star", "count": 248 },
+      { "name": "3 star", "count": 512 },
+      { "name": "4 star", "count": 1312 },
+      { "name": "5 star", "count": 4969 }
+    ]
+  },
+  {
+    "id": 23,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRGcDuU-Y4XkczOdzmCgJHB4f6mWIy_qME1A&s",
+    "title": "SleepNest",
+    "companyName": "CalmWave Ltd.",
+    "description": "SleepNest helps users fall asleep faster with ambient sounds, bedtime stories, and smart sleep tracking. It analyzes your sleep cycle and gives daily sleep quality reports. You can mix sounds to create your own calming environment.",
+    "size": 64,
+    "reviews": 8321,
+    "ratingAvg": 4.9,
+    "downloads": 2700000,
+    "ratings": [
+      { "name": "1 star", "count": 87 },
+      { "name": "2 star", "count": 135 },
+      { "name": "3 star", "count": 276 },
+      { "name": "4 star", "count": 1120 },
+      { "name": "5 star", "count": 6703 }
+    ]
+  },
+  {
+    "id": 24,
+    "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200,h=630,fit=crop,f=jpeg/YNqZjGOXwwckj3Vw/cm_0001_21_logo_v6-01-mk32j9X9aJHxw53x.jpg",
+    "title": "ChefMate",
+    "companyName": "KitchenCraft",
+    "description": "ChefMate makes home cooking smarter with AI recipe recommendations based on available ingredients. It supports step-by-step voice-guided cooking and automatically creates shopping lists for missing items. Users can share recipes and track nutritional intake easily.",
+    "size": 78,
+    "reviews": 5643,
+    "ratingAvg": 4.7,
+    "downloads": 1450000,
+    "ratings": [
+      { "name": "1 star", "count": 239 },
+      { "name": "2 star", "count": 314 },
+      { "name": "3 star", "count": 564 },
+      { "name": "4 star", "count": 1645 },
+      { "name": "5 star", "count": 2881 }
+    ]
+  },
+  {
+    "id": 25,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXFZzSTr-hg4FsRNMw48oz1YJuHq73rWH8Ww&s",
+    "title": "GameHub Arena",
+    "companyName": "PlayNova Interactive",
+    "description": "GameHub Arena is a one-stop destination for discovering and streaming the latest mobile games. It includes community tournaments, live leaderboards, and personalized game feeds. Users can connect with friends, share clips, and even win digital rewards through gameplay challenges.",
+    "size": 115,
+    "reviews": 27894,
+    "ratingAvg": 4.5,
+    "downloads": 8900000,
+    "ratings": [
+      { "name": "1 star", "count": 2531 },
+      { "name": "2 star", "count": 3108 },
+      { "name": "3 star", "count": 4790 },
+      { "name": "4 star", "count": 7568 },
+      { "name": "5 star", "count": 9897 }
+    ]
+  },
+  {
+    "id": 1,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1-GEK8UGzI8aqh17D_mUBQGsprgfSxOBwLA&s",
+    "title": "CodeMate",
+    "companyName": "DevFlow Systems",
+    "description": "CodeMate is a next-generation AI-powered coding assistant that helps developers write, debug, and optimize code faster. It supports multiple languages including JavaScript, Python, and C++. The app integrates with VS Code and GitHub, providing real-time suggestions and error detection for efficient software development.",
+    "size": 68,
+    "reviews": 10345,
+    "ratingAvg": 4.8,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 219 },
+      { "name": "2 star", "count": 312 },
+      { "name": "3 star", "count": 654 },
+      { "name": "4 star", "count": 1892 },
+      { "name": "5 star", "count": 7268 }
+    ]
+  },
+
+  {
+    "id": 2,
+    "image": "https://storage.googleapis.com/flexrc/wp-content/uploads/sites/2/2023/06/wp-cloudsync-master-pro-logo.png",
+    "title": "CloudSync Pro",
+    "companyName": "NebulaSoft",
+    "description": "CloudSync Pro securely stores and syncs your files across multiple devices. It uses end-to-end encryption and advanced compression to ensure data safety and faster uploads. With integrated backup and offline sync, you can access important documents anytime, anywhere.",
+    "size": 91,
+    "reviews": 12430,
+    "ratingAvg": 4.6,
+    "downloads": 3400000,
+    "ratings": [
+      { "name": "1 star", "count": 512 },
+      { "name": "2 star", "count": 728 },
+      { "name": "3 star", "count": 1294 },
+      { "name": "4 star", "count": 2430 },
+      { "name": "5 star", "count": 7466 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcFOVOXMdo-wVXnq_J0Hg2Kf_8HyaJ1w1F_Q&s",
+    "title": "DataViz Studio",
+    "companyName": "Infograph Labs",
+    "description": "DataViz Studio allows analysts and developers to create stunning interactive data visualizations using drag-and-drop charts. It supports CSV, API, and live database connections. Perfect for dashboards, reports, and presentation visuals — no coding skills required.",
+    "size": 104,
+    "reviews": 6742,
+    "ratingAvg": 4.5,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 322 },
+      { "name": "2 star", "count": 512 },
+      { "name": "3 star", "count": 821 },
+      { "name": "4 star", "count": 1894 },
+      { "name": "5 star", "count": 3193 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaD9HyHzTFGoyYN0-PgS0qmSAo8tL0GyaKvg&s",
+    "title": "CyberGuard",
+    "companyName": "SafeNet Security",
+    "description": "CyberGuard offers all-in-one digital protection against viruses, phishing, and ransomware attacks. Its smart threat detection engine monitors your device in real time and blocks suspicious network activities. The app also includes a built-in VPN for secure browsing.",
+    "size": 78,
+    "reviews": 18490,
+    "ratingAvg": 4.7,
+    "downloads": 5600000,
+    "ratings": [
+      { "name": "1 star", "count": 1245 },
+      { "name": "2 star", "count": 932 },
+      { "name": "3 star", "count": 1478 },
+      { "name": "4 star", "count": 4123 },
+      { "name": "5 star", "count": 8712 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://ausha.co.in/cdn/shop/files/C_bbf9d5a9-b1b5-48b1-a6f3-b8b9d509c33b.jpg?v=1712641422",
+    "title": "AI Translator",
+    "companyName": "PolyTech AI",
+    "description": "AI Translator breaks language barriers with its real-time translation engine powered by neural networks. It supports 120+ languages, voice recognition, and instant conversation mode. Users can translate text, audio, or camera input for travel, study, or business.",
+    "size": 63,
+    "reviews": 20543,
+    "ratingAvg": 4.9,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 213 },
+      { "name": "2 star", "count": 376 },
+      { "name": "3 star", "count": 621 },
+      { "name": "4 star", "count": 1849 },
+      { "name": "5 star", "count": 15484 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://play-lh.googleusercontent.com/jITwQ0hzxPTy-UC9RrFfV_uz2tfbzny99-YCdI5dbM3CzvLhxCshTxVVWeBFV5heMQ",
+    "title": "ServerPulse",
+    "companyName": "CloudOps Systems",
+    "description": "ServerPulse monitors website uptime, performance, and server health in real time. It sends instant alerts via email, SMS, or Slack when downtime occurs. With built-in analytics and API integration, DevOps teams can maintain 99.9% reliability effortlessly.",
+    "size": 85,
+    "reviews": 4821,
+    "ratingAvg": 4.3,
+    "downloads": 820000,
+    "ratings": [
+      { "name": "1 star", "count": 301 },
+      { "name": "2 star", "count": 419 },
+      { "name": "3 star", "count": 728 },
+      { "name": "4 star", "count": 1623 },
+      { "name": "5 star", "count": 1750 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://repository-images.githubusercontent.com/140680839/98c44d00-69a6-11e9-9a1c-a6265bc3bcd9",
+    "title": "BugTracker X",
+    "companyName": "SprintHub Dev",
+    "description": "BugTracker X is a collaborative issue-tracking platform built for agile teams. It helps developers log, assign, and resolve bugs efficiently. With Kanban boards, sprint tracking, and integration with Jira and GitLab, it streamlines the entire development cycle.",
+    "size": 93,
+    "reviews": 7654,
+    "ratingAvg": 4.4,
+    "downloads": 1320000,
+    "ratings": [
+      { "name": "1 star", "count": 452 },
+      { "name": "2 star", "count": 621 },
+      { "name": "3 star", "count": 1021 },
+      { "name": "4 star", "count": 2034 },
+      { "name": "5 star", "count": 3526 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc0Mfo-wlmyaHglpAojtmuXU_iDlGP73zW3Q&s",
+    "title": "QuantumNotes",
+    "companyName": "TechVerse Labs",
+    "description": "QuantumNotes is a futuristic notepad app designed for developers, engineers, and researchers. It allows markdown syntax, code blocks, and AI-powered auto-formatting. Syncs with GitHub Gists and lets users collaborate on technical notes and snippets.",
+    "size": 50,
+    "reviews": 5432,
+    "ratingAvg": 4.6,
+    "downloads": 980000,
+    "ratings": [
+      { "name": "1 star", "count": 189 },
+      { "name": "2 star", "count": 241 },
+      { "name": "3 star", "count": 543 },
+      { "name": "4 star", "count": 1432 },
+      { "name": "5 star", "count": 3027 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://opengraph.githubassets.com/5f95d60ad8efaf4568018029d36b7c6c02c1330051ef8d0d8762221ea40b3c97/NeuraSearch/Spotify-Session-Skipping-Behaviour",
+    "title": "NeuraSearch",
+    "companyName": "DataMind AI",
+    "description": "NeuraSearch uses advanced semantic search algorithms to find relevant information instantly. It understands context, meaning, and intent behind queries. Perfect for researchers, students, and developers who want smarter search results beyond basic keyword matches.",
+    "size": 72,
+    "reviews": 6328,
+    "ratingAvg": 4.7,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 276 },
+      { "name": "2 star", "count": 345 },
+      { "name": "3 star", "count": 528 },
+      { "name": "4 star", "count": 1548 },
+      { "name": "5 star", "count": 3631 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://steltix-staging.com/wp-content/uploads/2019/09/partner-logo-autodeploy-300x189.png",
+    "title": "AutoDeploy",
+    "companyName": "DevCloud Automations",
+    "description": "AutoDeploy automates the entire CI/CD process for web and mobile applications. It connects with GitHub, GitLab, and Bitbucket to deploy apps to AWS, Vercel, or Netlify automatically. Developers can monitor build logs, manage environments, and roll back updates in one click.",
+    "size": 118,
+    "reviews": 8532,
+    "ratingAvg": 4.5,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 534 },
+      { "name": "2 star", "count": 719 },
+      { "name": "3 star", "count": 1098 },
+      { "name": "4 star", "count": 2439 },
+      { "name": "5 star", "count": 3742 }
+    ]
+  }
+]
