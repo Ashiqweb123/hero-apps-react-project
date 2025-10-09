@@ -4,22 +4,16 @@ import { Link } from "react-router";
 const Header = () => {
   const links = (
     <>
-      <Link to="/">
-        <li>
-          <a href="">Home</a>
-        </li>{" "}
+      <Link className="mr-2" to="/">
+        <li>Home</li>
       </Link>
 
-      <Link to="/apps">
-        <li>
-          <a href="">Apps</a>
-        </li>
+      <Link className="mr-2" to="/apps">
+        <li>Apps</li>
       </Link>
 
-      <Link to="/install">
-        <li>
-          <a href="">Installation</a>
-        </li>
+      <Link className="mr-2" to="/install">
+        <li>Installation</li>
       </Link>
     </>
   );

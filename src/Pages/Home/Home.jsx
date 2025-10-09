@@ -1,6 +1,10 @@
 import React from "react";
+import { Link, useLoaderData } from "react-router";
+import SingleCard from "../SingleCard/SingleCard";
 
 const Home = () => {
+  const data = useLoaderData();
+  const homeData = data.slice(0, 8);
   return (
     <div>
       <div className="hero bg-base-200 min-h-screen">
@@ -67,6 +71,25 @@ const Home = () => {
         </div>
       </div>
       {/* states section */}
+
+      {/* Tranding-Apps */}
+      <div>
+        <h2 className="text-center font bold text-5xl">Trending Apps</h2>
+        <p className="text-gray-400 text-2xl text-center my-3">
+          Explore All Trending Apps on the Market developed by us
+        </p>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 my-6 w-3/4 mx-auto">
+        {homeData.map((singledata) => (
+          <SingleCard key={data.id} singledata={singledata}></SingleCard>
+        ))}
+      </div>
+      <div className="w-3/4 mx-auto">
+        <Link to="/apps" className="btn btn-info my-3 text-white ">
+          Show All
+        </Link>
+      </div>
+      {/* Tranding-Apps */}
     </div>
   );
 };
