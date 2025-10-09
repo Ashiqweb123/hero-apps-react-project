@@ -2,11 +2,11 @@ import React from "react";
 import { Link } from "react-router";
 
 const SingleCard = ({ singledata }) => {
-  const { title, image, downloads, ratingAvg } = singledata;
+  const { title, image, downloads, id, ratingAvg } = singledata;
   console.log(singledata);
   return (
     <div>
-      <Link to="/apps">
+      <Link to={`/appDetails/${id}`}>
         <div className="card bg-base-100 border shadow-sm">
           <figure className="h-48 overflow-hidden">
             <img className="w-full object-cover" src={image} alt="Shoes" />

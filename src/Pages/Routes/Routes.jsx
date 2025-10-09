@@ -6,6 +6,7 @@ import Install from "../Install/Install";
 import Root from "../Root/Root";
 import Error from "../Error/Error";
 import Apps from "../Apps/Apps";
+import AppDetails from "../AppDetails/AppDetails";
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -15,12 +16,17 @@ export const router = createBrowserRouter([
       {
         index: true,
         path: "/",
-        loader: () => fetch("./heroApp.json"),
+        loader: () => fetch("../heroApp.json"),
         Component: Home,
       },
       {
         path: "/apps",
+        loader: () => fetch("../heroApp.json"),
         Component: Apps,
+      },
+      {
+        path: "/appDetails/:id",
+        Component: AppDetails,
       },
       {
         path: "/install",

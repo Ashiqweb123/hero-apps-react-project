@@ -81,7 +81,7 @@ const Home = () => {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 my-6 w-3/4 mx-auto">
         {homeData.map((singledata) => (
-          <SingleCard key={data.id} singledata={singledata}></SingleCard>
+          <SingleCard key={singledata.id} singledata={singledata}></SingleCard>
         ))}
       </div>
       <div className="w-3/4 mx-auto">
