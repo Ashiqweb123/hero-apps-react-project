@@ -26,6 +26,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/appDetails/:id",
+        loader: () => fetch("../heroApp.json"),
         Component: AppDetails,
       },
       {
