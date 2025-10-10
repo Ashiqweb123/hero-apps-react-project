@@ -1,13 +1,20 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLoaderData, useParams } from "react-router";
 import SingleRating from "../SingleRating/SingleRating";
+import { ToastContainer, toast } from "react-toastify";
 
 const AppDetails = () => {
+  const [installed, setInstalled] = useState(false);
   const { id } = useParams();
   const singleAppData = useLoaderData();
   const appIdNum = Number(id);
   const singleApp = singleAppData.find((app) => app.id === appIdNum);
   console.log(singleApp);
+  const handleInstall = () => {
+    setInstalled(true);
+    toast("Your APP is Installed");
+  };
+
   const {
     image,
     title,
@@ -54,9 +61,15 @@ const AppDetails = () => {
               </h2>
             </div>
             <div className="card-actions justify-end">
-              <button className="btn btn-primary mx-auto w-48 px-3 py-4">
-                Install (Size: {size}MB)
+              <button
+                onClick={handleInstall}
+                className={`btn btn-primary mx-auto w-48 px-3 py-4 transition-all duration-300 ${
+                  installed ? "cursor-not-allowed" : ""
+                }`}
+              >
+                {installed ? "Installed" : `Install (Size: ${size}MB)`}
               </button>
+              <ToastContainer />
             </div>
           </div>
         </div>
