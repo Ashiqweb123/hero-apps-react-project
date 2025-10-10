@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 const SingleCard = ({ singledata }) => {
   const { title, image, downloads, id, ratingAvg } = singledata;
-  console.log(singledata);
+  // console.log(singledata);
   return (
     <div>
       <Link to={`/appDetails/${id}`}>

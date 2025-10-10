@@ -10,8 +10,6 @@ import {
 } from "recharts";
 
 const SingleRating = ({ singleRating }) => {
-  console.log(singleRating);
-
   return (
     <div className="w-full md:w-2/3 mx-auto my-8">
       <h2 className="text-center text-3xl font-semibold my-4">

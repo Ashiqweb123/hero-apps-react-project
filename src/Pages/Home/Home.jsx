@@ -30,6 +30,7 @@ const Home = () => {
               >
                 Google PlayStore
               </a>
+
               <a
                 href="https://www.apple.com/app-store/"
                 target="_blank"
@@ -40,7 +41,7 @@ const Home = () => {
             </div>
             <img
               src="/public/banner.jpg"
-              className="max-w-2xs md:max-w-full rounded-lg shadow-2xl my-4"
+              className="w-full md:w-full rounded-lg shadow-2xl my-4 object-cover"
             />
           </div>
         </div>

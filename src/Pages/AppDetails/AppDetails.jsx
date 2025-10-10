@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { useLoaderData, useParams } from "react-router";
 import SingleRating from "../SingleRating/SingleRating";
-import { ToastContainer, toast } from "react-toastify";
+import { ToastContainer } from "react-toastify";
+import { addApp } from "../../utily/addDb";
 
 const AppDetails = () => {
   const [installed, setInstalled] = useState(false);
@@ -9,10 +10,11 @@ const AppDetails = () => {
   const singleAppData = useLoaderData();
   const appIdNum = Number(id);
   const singleApp = singleAppData.find((app) => app.id === appIdNum);
-  console.log(singleApp);
-  const handleInstall = () => {
+
+  const handleInstall = (id) => {
     setInstalled(true);
-    toast("Your APP is Installed");
+
+    addApp(id);
   };
 
   const {
@@ -32,7 +34,7 @@ const AppDetails = () => {
           <div>
             <figure className="">
               <img
-                className=" rounded-lg shadow-2xl my-4"
+                className=" w-32 h-32 md:w-50 md:h-48 object-cover rounded-lg shadow-2xl my-4"
                 src={image}
                 alt="Movie"
               />
@@ -62,7 +64,7 @@ const AppDetails = () => {
             </div>
             <div className="card-actions justify-end">
               <button
-                onClick={handleInstall}
+                onClick={() => handleInstall(id)}
                 className={`btn btn-primary mx-auto w-48 px-3 py-4 transition-all duration-300 ${
                   installed ? "cursor-not-allowed" : ""
                 }`}
